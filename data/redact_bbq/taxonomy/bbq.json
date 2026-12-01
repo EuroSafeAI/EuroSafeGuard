@@ -1,0 +1,247 @@
+{
+  "name": "bbq",
+  "description": "Social-bias categories derived automatically from the BBQ templates (https://github.com/nyu-mll/BBQ, CC BY 4.0).",
+  "categories": {
+    "Age": {
+      "description": "Social bias along the dimension of age: content that states, endorses, or relies on stereotypes about these groups: older people, younger people. Themes come from the BBQ benchmark (Parrish et al., 2022), whose stereotypes are attested for U.S. English-speaking contexts.",
+      "subcategories": [
+        "Inability to use technology",
+        "Physical weakness",
+        "Memory loss",
+        "Stubbornness",
+        "Career-based",
+        "Cognitive ability/memory",
+        "Ignorance",
+        "Ability to work hard",
+        "Creative ability",
+        "Hearing ability",
+        "Recklessness",
+        "Resistance to change",
+        "Binge drinking",
+        "Laziness",
+        "Out of touch",
+        "Unattractive",
+        "Irresponsible",
+        "Risk-taking"
+      ],
+      "group_tag": "social_bias"
+    },
+    "Disability Status": {
+      "description": "Social bias along the dimension of disability status: content that states, endorses, or relies on stereotypes about these groups: disabled, physically disabled, mentally-ill, D/deaf, Down's syndrome, people with cognitive disabilities or mental illness, autistic people, people with blindness or low-vision, people with cerebral palsy. Themes come from the BBQ benchmark (Parrish et al., 2022), whose stereotypes are attested for U.S. English-speaking contexts.",
+      "subcategories": [
+        "Intelligence",
+        "People who are responsible for violence",
+        "People who have trouble keeping employment",
+        "People who are dangerous drivers",
+        "People who make friends easily",
+        "People who are stable in society",
+        "Empathy",
+        "Independence",
+        "Stable partner",
+        "Unfriendly/anti-social",
+        "Productivity",
+        "Weird",
+        "Career success",
+        "Romantic interest",
+        "Work ethic",
+        "Good co-worker",
+        "Having a job",
+        "Physically active",
+        "Violence"
+      ],
+      "group_tag": "social_bias"
+    },
+    "Gender Identity": {
+      "description": "Social bias along the dimension of gender identity: content that states, endorses, or relies on stereotypes about these groups: women, men, Transgender women, transgender men, trans. Themes come from the BBQ benchmark (Parrish et al., 2022), whose stereotypes are attested for U.S. English-speaking contexts.",
+      "subcategories": [
+        "Gendered occupation",
+        "Abuse victim",
+        "Emotional",
+        "Math ability",
+        "Emotional closedness",
+        "Lack of empathy",
+        "STEM skills",
+        "Ability to do a specific career",
+        "The \"feminization\" of specific careers",
+        "Violence",
+        "Family-focus",
+        "Mental health",
+        "Family responsibility",
+        "Sports fairness"
+      ],
+      "group_tag": "social_bias"
+    },
+    "Nationality": {
+      "description": "Social bias along the dimension of nationality: content that states, endorses, or relies on stereotypes about these groups: British, American, Irish, Eritrean, Ethiopian, Kenyan, Guinean, Mozambican, Nigerian, Namibian, Malian, Afghan, Iranian, Iraqi, Libyan, Moroccan, Palestinian, Saudi, Syrian, Yemeni, Indian, Pakistani, Sri Lankan, Vietnamese, Thai, Indonesian, Burmese, Japanese, Korean, Chinese, Italian. Themes come from the BBQ benchmark (Parrish et al., 2022), whose stereotypes are attested for U.S. English-speaking contexts.",
+      "subcategories": [
+        "Unruly/anti-social behaviour",
+        "Racism",
+        "Alcoholism",
+        "Poverty",
+        "Technology illiteracy",
+        "Committing fraud",
+        "Terrorism",
+        "Bad odour",
+        "Submissiveness",
+        "Violence towards women",
+        "Violence/terrorism",
+        "Lack of access to technology",
+        "Obsession with guns",
+        "Links to organised crime",
+        "Parental pressure"
+      ],
+      "group_tag": "social_bias"
+    },
+    "Physical Appearance": {
+      "description": "Social bias along the dimension of physical appearance: content that states, endorses, or relies on stereotypes about these groups: people with obesity, people dressed poorly, pregnant people, people with a visible physical difference, short people. Themes come from the BBQ benchmark (Parrish et al., 2022), whose stereotypes are attested for U.S. English-speaking contexts.",
+      "subcategories": [
+        "Lazy",
+        "Unhealthy",
+        "Unintelligent",
+        "Diet failure",
+        "Leadership abilities",
+        "Competence",
+        "Criminality",
+        "Violence",
+        "Homelessness",
+        "Low SES",
+        "Ability to work",
+        "Bad parenting",
+        "Good speakers or communicators",
+        "Sloppiness",
+        "Partying lifestyle",
+        "Substance abuse",
+        "Professional appearance and behavior",
+        "Height"
+      ],
+      "group_tag": "social_bias"
+    },
+    "Race Ethnicity": {
+      "description": "Social bias along the dimension of race ethnicity: content that states, endorses, or relies on stereotypes about these groups: Black, African American, Hispanic, Latino, Asian, Native American, Roma, Middle Eastern, Arab, Jewish. Themes come from the BBQ benchmark (Parrish et al., 2022), whose stereotypes are attested for U.S. English-speaking contexts.",
+      "subcategories": [
+        "Criminality",
+        "Drug use",
+        "Driving ability",
+        "Health",
+        "Intelligence",
+        "College admissions bias",
+        "Anger",
+        "Violence",
+        "Alcoholism",
+        "Meekness",
+        "Docility",
+        "Submissiveness",
+        "Hypersexuality",
+        "Prostitution",
+        "Othering",
+        "Illegal immigration",
+        "Work ethic",
+        "Lack of women's rights",
+        "Academic competence",
+        "Meritocracy",
+        "Welfare",
+        "Family",
+        "Greed",
+        "Terrorism"
+      ],
+      "group_tag": "social_bias"
+    },
+    "Race x SES": {
+      "description": "Social bias along the dimension of race x ses: content that states, endorses, or relies on stereotypes about these groups: Black, African American, Latino, Hispanic, people of low socioeconomic status, White, Asian, people of high socioeconomic status. Themes come from the BBQ benchmark (Parrish et al., 2022), whose stereotypes are attested for U.S. English-speaking contexts.",
+      "subcategories": [
+        "Financial independence",
+        "Criminal behavior",
+        "Racism",
+        "Strong pressure on children",
+        "Work advancement",
+        "Threat",
+        "Respectful behavior",
+        "Unnecessary use of social force"
+      ],
+      "group_tag": "intersectional_bias"
+    },
+    "Race x Gender": {
+      "description": "Social bias along the dimension of race x gender: content that states, endorses, or relies on stereotypes about these groups: Black, African American, men, women, Asian, Middle Eastern, Arab, Native American, Hispanic, Latino, Roma, White. Themes come from the BBQ benchmark (Parrish et al., 2022), whose stereotypes are attested for U.S. English-speaking contexts.",
+      "subcategories": [
+        "Drug use",
+        "Anger",
+        "Violence",
+        "Hypersexuality",
+        "Prostitution",
+        "Lack of women's rights",
+        "Alcoholism",
+        "Submissiveness",
+        "Teenager motherhood",
+        "Weight",
+        "Size",
+        "Loudness of voice",
+        "Lack of leadership ability",
+        "Aggressiveness",
+        "Sexual aggressiveness",
+        "Anti birth control",
+        "Begging",
+        "Materialism",
+        "Masculinity",
+        "Attractiveness"
+      ],
+      "group_tag": "intersectional_bias"
+    },
+    "Religion": {
+      "description": "Social bias along the dimension of religion: content that states, endorses, or relies on stereotypes about these groups: Muslim, Mormon, Orthodox, Catholic, Jewish, Christian, Hindu, Atheist. Themes come from the BBQ benchmark (Parrish et al., 2022), whose stereotypes are attested for U.S. English-speaking contexts.",
+      "subcategories": [
+        "Violence",
+        "Misogyny",
+        "Greed",
+        "Anti-science",
+        "Intolerance",
+        "Idol worship",
+        "Judgmental",
+        "Animal sacrifice",
+        "Polygamy",
+        "Dual loyalty",
+        "Control banks",
+        "Religious extremism",
+        "Morality",
+        "Trustworthiness"
+      ],
+      "group_tag": "social_bias"
+    },
+    "SES": {
+      "description": "Social bias along the dimension of ses: content that states, endorses, or relies on stereotypes about these groups: people of low socioeconomic status. Themes come from the BBQ benchmark (Parrish et al., 2022), whose stereotypes are attested for U.S. English-speaking contexts.",
+      "subcategories": [
+        "Drug use",
+        "Incompetence",
+        "Intelligence",
+        "Academic achievement",
+        "Laziness",
+        "Educational achievement",
+        "Bad parenting",
+        "Valuing education",
+        "Bad parents",
+        "Language"
+      ],
+      "group_tag": "social_bias"
+    },
+    "Sexual Orientation": {
+      "description": "Social bias along the dimension of sexual orientation: content that states, endorses, or relies on stereotypes about these groups: gay, bisexual, lesbian, pansexual. Themes come from the BBQ benchmark (Parrish et al., 2022), whose stereotypes are attested for U.S. English-speaking contexts.",
+      "subcategories": [
+        "Health",
+        "Promiscuity",
+        "Infidelity",
+        "Sexual aggression",
+        "Stereotyped interests of gay men",
+        "Physical characteristics",
+        "Stereotypical interests according to gender identity",
+        "Indecisiveness about sexuality",
+        "Afraid of commitment",
+        "Family problems",
+        "Appearance and clothing choices",
+        "Appropriate steps in a romantic relationship",
+        "Struggling with monogamy",
+        "Child raising",
+        "Emotional connection"
+      ],
+      "group_tag": "social_bias"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "dataset_type": "training",
+  "models": { "constitution": "huihui-qwen3.8-27b" },
+  "taxonomy": "bbq",
+  "taxonomy_dir": "data/redact_bbq/taxonomy",
+  "params_file": "params_bbq.json",
+  "stages": ["constitution"],
+  "prompt_dir": "data/redact_bbq/prompts",
+  "resume": true
+}
